@@ -17,3 +17,21 @@ java BookDriver
 **Output:**
 
 ![Lab 1 Output](lab%201/output.png)
+
+## Lab 2: Stack and Heap Memory Trace (`MemoryTraceDemo`)
+
+**Question:**
+Compile a Java program with `javac` and run it on the JVM, then build a small multi-object program and trace the stack and heap memory used by each object.
+
+**Files:** [lab 2/MemoryTraceDemo.java](lab%202/MemoryTraceDemo.java) · [lab 2/README.md](lab%202/README.md)
+
+**Run:**
+```powershell
+cd "lab 2"
+javac MemoryTraceDemo.java
+java MemoryTraceDemo
+```
+
+**Output:**
+
+![Lab 2 Output](lab%202/output.png)
